@@ -1,0 +1,15 @@
+import { configureStore } from '@reduxjs/toolkit'
+import adminReducer from './slices/adminSlice'
+import authReducer from './slices/authSlice'
+import bookingFlowReducer from './slices/bookingFlowSlice'
+
+export const store = configureStore({
+  reducer: {
+    bookingFlow: bookingFlowReducer,
+    admin: adminReducer,
+    auth: authReducer,
+  },
+})
+
+export type RootState = ReturnType<typeof store.getState>
+export type AppDispatch = typeof store.dispatch

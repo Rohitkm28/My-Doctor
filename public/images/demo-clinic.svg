@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="clinicSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="clinicWall" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#ecfeff"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#clinicSky)"/>
+  <!-- floor -->
+  <rect y="280" width="480" height="80" fill="#cbd5e1"/>
+  <rect y="280" width="480" height="12" fill="#94a3b8" opacity="0.35"/>
+  <!-- back wall -->
+  <rect x="40" y="60" width="400" height="220" rx="8" fill="url(#clinicWall)" stroke="#0f766e" stroke-width="3"/>
+  <!-- window -->
+  <rect x="300" y="90" width="110" height="95" rx="6" fill="#cffafe" stroke="#0f766e" stroke-width="2.5"/>
+  <path d="M355 90v95M300 137h110" stroke="#0f766e" stroke-width="2" opacity="0.5"/>
+  <!-- poster / cross -->
+  <rect x="70" y="95" width="72" height="72" rx="8" fill="#fff" stroke="#0f766e" stroke-width="2.5"/>
+  <path d="M106 108v46M84 131h44" stroke="#14b8a6" stroke-width="8" stroke-linecap="round"/>
+  <!-- exam chair -->
+  <path d="M120 255h140v45H120z" fill="#64748b" stroke="#334155" stroke-width="2" rx="0"/>
+  <path d="M165 200c-28 0-50 22-50 50v25h180v-25c0-28-22-50-50-50h-80z" fill="#94a3b8" stroke="#334155" stroke-width="2.5"/>
+  <ellipse cx="205" cy="200" rx="55" ry="22" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+  <!-- cabinet -->
+  <rect x="360" y="175" width="70" height="105" rx="6" fill="#fff" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="395" cy="210" r="6" fill="#14b8a6"/>
+  <rect x="368" y="235" width="54" height="38" rx="4" fill="#f1f5f9" stroke="#94a3b8"/>
+  <!-- lamp -->
+  <path d="M95 60v55" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <path d="M55 118h80l-18 42H73z" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+  <!-- plant -->
+  <ellipse cx="52" cy="268" rx="22" ry="10" fill="#0f766e" opacity="0.25"/>
+  <path d="M52 268V210" stroke="#166534" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="52" cy="198" rx="28" ry="18" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+  <!-- friendly accent -->
+  <text x="240" y="42" text-anchor="middle" fill="#0f766e" font-family="system-ui,sans-serif" font-size="18" font-weight="800" letter-spacing="0.06em">OUTPATIENT CLINIC</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="mdCross" x1="10" y1="8" x2="38" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00BFA5"/>
+      <stop offset="1" stop-color="#009689"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="#0A2351"/>
+  <path
+    d="M24 12v24M12 24h24"
+    stroke="url(#mdCross)"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+  <circle cx="24" cy="24" r="16" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5" fill="none"/>
+</svg>

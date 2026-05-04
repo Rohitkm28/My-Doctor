@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="hospSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#99f6e4"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="hospGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cffafe"/>
+      <stop offset="100%" stop-color="#a5f3fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#hospSky)"/>
+  <!-- ground -->
+  <ellipse cx="320" cy="330" rx="300" ry="36" fill="#0f766e" opacity="0.15"/>
+  <rect y="300" width="640" height="60" fill="#94a3b8"/>
+  <rect y="300" width="640" height="14" fill="#64748b"/>
+  <!-- main building -->
+  <rect x="140" y="95" width="360" height="205" rx="10" fill="#f8fafc" stroke="#0f766e" stroke-width="3.5"/>
+  <!-- roof accent -->
+  <path d="M120 95h400l-24-38H144z" fill="#14b8a6" stroke="#0f766e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- medical cross on roof -->
+  <rect x="300" y="48" width="40" height="12" rx="3" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+  <rect x="314" y="34" width="12" height="40" rx="3" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+  <!-- windows grid -->
+  <g stroke="#0f766e" stroke-width="2">
+    <rect x="165" y="125" width="52" height="62" rx="4" fill="url(#hospGlass)"/>
+    <rect x="235" y="125" width="52" height="62" rx="4" fill="url(#hospGlass)"/>
+    <rect x="305" y="125" width="52" height="62" rx="4" fill="url(#hospGlass)"/>
+    <rect x="375" y="125" width="52" height="62" rx="4" fill="url(#hospGlass)"/>
+    <rect x="445" y="125" width="52" height="62" rx="4" fill="url(#hospGlass)"/>
+    <rect x="165" y="200" width="52" height="62" rx="4" fill="url(#hospGlass)"/>
+    <rect x="235" y="200" width="52" height="62" rx="4" fill="url(#hospGlass)"/>
+    <rect x="375" y="200" width="52" height="62" rx="4" fill="url(#hospGlass)"/>
+    <rect x="445" y="200" width="52" height="62" rx="4" fill="url(#hospGlass)"/>
+  </g>
+  <!-- entrance -->
+  <rect x="288" y="195" width="64" height="105" rx="6" fill="#e0f2fe" stroke="#0f766e" stroke-width="3"/>
+  <rect x="296" y="205" width="48" height="88" rx="4" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="332" cy="248" r="4" fill="#14b8a6"/>
+  <!-- side wing -->
+  <rect x="40" y="165" width="95" height="135" rx="8" fill="#ecfeff" stroke="#0f766e" stroke-width="2.5"/>
+  <rect x="58" y="185" width="28" height="38" rx="3" fill="url(#hospGlass)" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="92" y="185" width="28" height="38" rx="3" fill="url(#hospGlass)" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="58" y="235" width="28" height="38" rx="3" fill="url(#hospGlass)" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="92" y="235" width="28" height="38" rx="3" fill="url(#hospGlass)" stroke="#0f766e" stroke-width="1.5"/>
+  <!-- clouds -->
+  <g fill="#fff" opacity="0.85">
+    <ellipse cx="520" cy="58" rx="42" ry="22"/>
+    <ellipse cx="548" cy="58" rx="32" ry="18"/>
+    <ellipse cx="490" cy="62" rx="28" ry="16"/>
+  </g>
+</svg>

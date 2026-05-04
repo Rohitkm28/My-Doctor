@@ -1,0 +1,223 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol";
+
+  /*
+   * My Doctor brand — matches `public/my-doctor-logo.png` (transparent wordmark):
+   * teal #00BFA5 · deep navy #0A2351. Legacy utility names kept for fewer refactors.
+   */
+  --color-brand-primary: #00bfa5;
+  --color-brand-primary-dark: #009689;
+  --color-brand-secondary: #2dd4bf;
+  --color-brand-ink: #0a2351;
+  --color-brand-ink-soft: #123a6b;
+  --color-brand-navy: #0a2351;
+  --color-brand-navy-soft: #123a6b;
+  --color-brand-orange: #00bfa5;
+  --color-brand-orange-dark: #009689;
+  --color-brand-blue: #2dd4bf;
+  --color-brand-surface: #e6faf8;
+
+  --animate-hero-fade-up: hero-fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-hero-fade-in: hero-fade-in 0.55s ease-out both;
+  --animate-hero-blob-slow: hero-blob-drift 16s ease-in-out infinite;
+  --animate-hero-blob-mid: hero-blob-drift 12s ease-in-out infinite reverse;
+  --animate-hero-blob-fast: hero-blob-drift 9s ease-in-out infinite;
+  --animate-hero-shimmer: hero-shimmer 2.8s ease-in-out infinite;
+  --animate-hero-float-y: hero-float-y 5s ease-in-out infinite;
+
+  @keyframes hero-fade-up {
+    from {
+      opacity: 0;
+      transform: translate3d(0, 18px, 0);
+    }
+    to {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+  }
+
+  @keyframes hero-fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes hero-blob-drift {
+    0%,
+    100% {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+    33% {
+      transform: translate3d(4%, -6%, 0) scale(1.04);
+    }
+    66% {
+      transform: translate3d(-3%, 4%, 0) scale(0.98);
+    }
+  }
+
+  @keyframes hero-shimmer {
+    0%,
+    100% {
+      opacity: 0.35;
+      transform: translateX(-8%);
+    }
+    50% {
+      opacity: 0.65;
+      transform: translateX(8%);
+    }
+  }
+
+  @keyframes hero-float-y {
+    0%,
+    100% {
+      transform: translate3d(0, 0, 0);
+    }
+    50% {
+      transform: translate3d(0, -6px, 0);
+    }
+  }
+}
+
+/* Short semantic classes — use in JSX instead of long utility chains */
+@layer components {
+  .ui-container {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .ui-container-sm {
+    @apply mx-auto w-full max-w-3xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .ui-card {
+    @apply rounded-2xl border border-emerald-100/90 bg-white shadow-sm;
+  }
+
+  .ui-app-header {
+    @apply sticky top-0 border-b border-emerald-100/80 bg-white/95 shadow-sm backdrop-blur-xl;
+  }
+
+  .ui-overlay-scrim {
+    @apply fixed inset-0 z-[100] bg-brand-primary/10 backdrop-blur-sm md:hidden;
+  }
+
+  .ui-bottom-sheet {
+    @apply fixed inset-x-0 bottom-0 z-[110] max-h-[min(78vh,28rem)] overflow-y-auto rounded-t-3xl border border-b-0 border-emerald-100/90 bg-white px-4 pt-2 shadow-lg md:hidden;
+  }
+
+  .ui-modal {
+    @apply mx-auto w-full max-w-lg rounded-2xl border border-emerald-100/90 bg-white p-7 shadow-xl;
+  }
+
+  .ui-dialog {
+    @apply mx-auto max-w-md rounded-2xl border border-emerald-100/90 bg-white p-8 shadow-xl;
+  }
+
+  .ui-hero {
+    @apply relative isolate w-full overflow-hidden rounded-3xl shadow-md ring-1 ring-emerald-100/80;
+  }
+
+  .ui-field {
+    @apply rounded-2xl border border-emerald-100 bg-white px-4 py-3 shadow-sm focus:border-brand-primary/35 focus:outline-none focus:ring-2 focus:ring-brand-primary/15;
+  }
+
+  .ui-btn-solid {
+    @apply rounded-2xl bg-gradient-to-r from-brand-secondary to-brand-primary py-3.5 text-sm font-bold text-white shadow-lg shadow-brand-primary/20 transition hover:brightness-105;
+  }
+
+  .ui-thumb {
+    @apply relative overflow-hidden rounded-2xl border border-emerald-100/90 bg-white shadow-sm;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-motion {
+    animation: none !important;
+  }
+}
+
+:root {
+  --text: #52525b;
+  --text-h: #0f172a;
+  /* Soft mint page canvas — pairs with white cards and teal brand accents */
+  --bg: #f3fbf9;
+  --border: #d1fae5;
+  --code-bg: #f4f4f5;
+  --accent: #00bfa5;
+  --accent-bg: rgba(0, 191, 165, 0.1);
+  --accent-border: rgba(0, 191, 165, 0.35);
+  --shadow:
+    rgba(0, 0, 0, 0.06) 0 1px 2px, rgba(0, 0, 0, 0.04) 0 8px 24px -4px;
+
+  font: 16px/150% var(--font-sans);
+  letter-spacing: -0.01em;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (min-width: 640px) {
+    font-size: 16px;
+  }
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  text-align: inherit;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+/* Let Tailwind utilities own heading styles inside the app shell */
+h1,
+h2,
+h3 {
+  font-family: inherit;
+  font-weight: inherit;
+  font-size: inherit;
+  margin: 0;
+  letter-spacing: inherit;
+  line-height: inherit;
+}
+
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: ui-monospace, Consolas, monospace;
+  display: inline-flex;
+  border-radius: 6px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 0.875rem;
+  line-height: 135%;
+  padding: 0.2rem 0.45rem;
+  background: var(--code-bg);
+}
+
+::selection {
+  background: rgba(0, 191, 165, 0.22);
+  color: var(--text-h);
+}
+
